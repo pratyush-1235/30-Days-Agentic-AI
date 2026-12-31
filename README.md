@@ -3,16 +3,16 @@
 
 # 🤖 30 Days of Agentic AI
 
-### From Zero to Production-Grade AI Agent Engineer
+### A hands-on, project-driven learning path for Agentic AI
 
-[![GitHub Repo stars](https://img.shields.io/github/stars/your-username/30-Days-Agentic-AI?style=social)](https://github.com/your-username/30-Days-Agentic-AI/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/your-username/30-Days-Agentic-AI?style=social)](https://github.com/your-username/30-Days-Agentic-AI/network/members)
+[![GitHub Repo stars](https://img.shields.io/github/stars/pratyush-1235/30-Days-Agentic-AI?style=social)](https://github.com/pratyush-1235/30-Days-Agentic-AI/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/pratyush-1235/30-Days-Agentic-AI?style=social)](https://github.com/pratyush-1235/30-Days-Agentic-AI/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![Made with ❤️](https://img.shields.io/badge/made%20with-%E2%9D%A4-red)](#)
 
-**A free, open-source, project-driven curriculum for learning Agentic AI — one day at a time.**
+**A structured learning repository exploring agent fundamentals, tool use, memory, RAG, multi-agent workflows and production considerations — one day at a time.**
 
 [Get Started](#-getting-started) • [Curriculum](#-30-day-curriculum) • [Projects](#-flagship-projects) • [Contribute](CONTRIBUTING.md) • [FAQ](FAQ.md)
 
@@ -189,7 +189,7 @@ Python • LangChain • LangGraph • OpenAI-compatible APIs • Model Context 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/30-Days-Agentic-AI.git
+git clone https://github.com/pratyush-1235/30-Days-Agentic-AI.git
 cd 30-Days-Agentic-AI
 
 # 2. Create a virtual environment
